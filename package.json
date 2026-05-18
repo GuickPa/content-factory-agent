@@ -1,0 +1,16 @@
+{
+  "name": "content-factory-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "sharp": "^0.33.2",
+    "canvas": "^2.11.2",
+    "fluent-ffmpeg": "^2.1.3",
+    "express": "^4.18.2",
+    "winston": "^3.11.0"
+  }
+}

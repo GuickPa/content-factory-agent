@@ -1,0 +1,20 @@
+{
+  "quote-card": {
+    "bgColor": "#1a1a2e",
+    "textColor": "#e94560",
+    "fontSize": 64,
+    "font": "sans-serif"
+  },
+  "promo-dark": {
+    "bgColor": "#0f0f0f",
+    "textColor": "#ffffff",
+    "fontSize": 72,
+    "font": "sans-serif"
+  },
+  "feature-highlight": {
+    "bgColor": "#16213e",
+    "textColor": "#4fc3f7",
+    "fontSize": 56,
+    "font": "sans-serif"
+  }
+}
